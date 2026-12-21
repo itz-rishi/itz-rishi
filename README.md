@@ -61,10 +61,10 @@
 | Project | Description | Tech |
 |---|---|---|
 | 🌐 **[Developer Portfolio](https://rishi-portfolio-xrbi.vercel.app/)** | Explore my projects, freelance work and interactive developer terminal. [Source code](https://github.com/itz-rishi/rishi-portfolio) | `Next.js` `TypeScript` `Tailwind CSS` `GSAP` |
-| 👨‍💼 **Employee Management System** | Employee records, attendance, leave, payroll and role-based authentication. | `Node.js` `Express.js` `MongoDB` `JavaScript` |
+| 👨‍💼 **[Employee Management System](https://github.com/itz-rishi/FullStack-EMS)** | Employee records, attendance, leave, payroll and role-based authentication. | `Node.js` `Express.js` `MongoDB` `JavaScript` |
 | 🤖 **JARVIS AI Voice Assistant** | Voice assistant with speech recognition, text-to-speech, web actions and AI conversations. | `Python` `SpeechRecognition` `pyttsx3` `OpenAI API` |
-| 🌦️ **Weather Application** | REST API based weather application with dynamic UI and error handling. | `JavaScript` `HTML5` `CSS3` `REST API` |
-| 🎓 **Student Management System** | C-based CRUD application with search and persistent file storage. | `C` `Structures` `File I/O` |
+| 🌦️ **[Weather Application](https://github.com/itz-rishi/Weatherline)** | REST API based weather application with dynamic UI and error handling. | `JavaScript` `HTML5` `CSS3` `REST API` |
+| 🎓 **[Student Management System v2.0](https://github.com/itz-rishi/StudentManagementSystem-2.0)** | Console application for managing and searching student records. | `Java` `OOP` `File I/O` |
 
 ---
 
@@ -116,7 +116,8 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img alt="Example contribution animation from Platane" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
+  <br/><small>Demo animation by <a href="https://github.com/Platane/snk">Platane</a></small>
 </p>
 
 ---
