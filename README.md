@@ -6,6 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Rishi+Mathur+%F0%9F%91%8B;Software+Developer+%7C+Java+%7C+Python;AI+%26+Machine+Learning+Enthusiast;Building+Projects+%7C+Learning+%7C+Improving"/>
 </p>
 
+<p align="center">
+  <a href="https://rishi-portfolio-xrbi.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-FF4928?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio" /></a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -56,6 +60,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| 🌐 **[Developer Portfolio](https://rishi-portfolio-xrbi.vercel.app/)** | Explore my projects, freelance work and interactive developer terminal. [Source code](https://github.com/itz-rishi/rishi-portfolio) | `Next.js` `TypeScript` `Tailwind CSS` `GSAP` |
 | 👨‍💼 **Employee Management System** | Employee records, attendance, leave, payroll and role-based authentication. | `Node.js` `Express.js` `MongoDB` `JavaScript` |
 | 🤖 **JARVIS AI Voice Assistant** | Voice assistant with speech recognition, text-to-speech, web actions and AI conversations. | `Python` `SpeechRecognition` `pyttsx3` `OpenAI API` |
 | 🌦️ **Weather Application** | REST API based weather application with dynamic UI and error handling. | `JavaScript` `HTML5` `CSS3` `REST API` |
